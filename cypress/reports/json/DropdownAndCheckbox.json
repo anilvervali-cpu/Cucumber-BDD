@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\DropdownAndCheckbox.feature",
+    "id": "DropdownAndCheckbox",
+    "keyword": "Feature",
+    "name": "DropdownAndCheckbox",
+    "elements": [
+      {
+        "id": "dropdown and checkbox testing-select dropdown and toggle checkbox states",
+        "keyword": "Scenario",
+        "name": "Dropdown and Checkbox Testing Select dropdown and toggle checkbox states",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

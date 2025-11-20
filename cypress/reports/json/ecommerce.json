@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\ecommerce.feature",
+    "id": "ecommerce",
+    "keyword": "Feature",
+    "name": "ecommerce",
+    "elements": [
+      {
+        "id": "end to end e-commerce validation-online purchase product",
+        "keyword": "Scenario",
+        "name": "End to End E-commerce Validation Online purchase Product",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

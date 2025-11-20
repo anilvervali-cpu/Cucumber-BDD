@@ -1,0 +1,16 @@
+[
+  {
+    "uri": "features/ecommerce.feature",
+    "id": "ecommerce",
+    "keyword": "Feature",
+    "name": "ecommerce",
+    "elements": [
+      {
+        "id": "end-to-end-ecommerce-validation-ecommerce-products-delivery",
+        "keyword": "Scenario",
+        "name": "end to end ecommerce validation Ecommerce products delivery",
+        "steps": []
+      }
+    ]
+  }
+]

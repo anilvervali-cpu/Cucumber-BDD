@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Fake Signup</h2>
+  <button onclick="sendMail()">Send Verification Email</button>
+
+  <script>
+    function sendMail() {
+      fetch("/send-email")
+        .then(r => r.text())
+        .then(alert);
+    }
+  </script>
+</body>
+</html>

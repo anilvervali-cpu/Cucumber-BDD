@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\DynamicTable.feature",
+    "id": "DynamicTable",
+    "keyword": "Feature",
+    "name": "DynamicTable",
+    "elements": [
+      {
+        "id": "customer table testing-verify table rows, columns, data, and pages",
+        "keyword": "Scenario",
+        "name": "Customer Table Testing Verify table rows, columns, data, and pages",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

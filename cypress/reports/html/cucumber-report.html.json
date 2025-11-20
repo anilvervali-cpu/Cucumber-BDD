@@ -1,0 +1,414 @@
+[
+  {
+    "uri": "cypress\\e2e\\custom.feature",
+    "id": "custom",
+    "keyword": "Feature",
+    "name": "custom",
+    "elements": [
+      {
+        "id": "login with custom command-successful login using custom command",
+        "keyword": "Scenario",
+        "name": "Login With Custom Command Successful login using custom command",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\datatablePagination.feature",
+    "id": "datatablePagination",
+    "keyword": "Feature",
+    "name": "datatablePagination",
+    "elements": [
+      {
+        "id": "pagination testing on datatables-validate pagination data and navigation",
+        "keyword": "Scenario",
+        "name": "Pagination Testing on DataTables Validate pagination data and navigation",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\DropdownAndCheckbox.feature",
+    "id": "DropdownAndCheckbox",
+    "keyword": "Feature",
+    "name": "DropdownAndCheckbox",
+    "elements": [
+      {
+        "id": "dropdown and checkbox testing-select dropdown and toggle checkbox states",
+        "keyword": "Scenario",
+        "name": "Dropdown and Checkbox Testing Select dropdown and toggle checkbox states",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\DynamicTable.feature",
+    "id": "DynamicTable",
+    "keyword": "Feature",
+    "name": "DynamicTable",
+    "elements": [
+      {
+        "id": "customer table testing-verify table rows, columns, data, and pages",
+        "keyword": "Scenario",
+        "name": "Customer Table Testing Verify table rows, columns, data, and pages",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\ecommerce.feature",
+    "id": "ecommerce",
+    "keyword": "Feature",
+    "name": "ecommerce",
+    "elements": [
+      {
+        "id": "end to end e-commerce validation-online purchase product",
+        "keyword": "Scenario",
+        "name": "End to End E-commerce Validation Online purchase Product",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\formValidation.feature",
+    "id": "formValidation",
+    "keyword": "Feature",
+    "name": "formValidation",
+    "elements": [
+      {
+        "id": "form validation-validate error message for invalid credentials",
+        "keyword": "Scenario",
+        "name": "Form Validation Validate error message for invalid credentials",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      },
+      {
+        "id": "form validation-submit the form with valid data",
+        "keyword": "Scenario",
+        "name": "Form Validation Submit the form with valid data",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\Hooks.feature",
+    "id": "Hooks",
+    "keyword": "Feature",
+    "name": "Hooks",
+    "elements": [
+      {
+        "id": "ecommerce shopping flow-add a product to the cart",
+        "keyword": "Scenario",
+        "name": "Ecommerce shopping flow Add a product to the cart",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\interceptfile.feature",
+    "id": "interceptfile",
+    "keyword": "Feature",
+    "name": "interceptfile",
+    "elements": [
+      {
+        "id": "network interception and modification-intercept and modify a network request",
+        "keyword": "Scenario",
+        "name": "Network Interception and Modification Intercept and modify a network request",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\login.feature",
+    "id": "login",
+    "keyword": "Feature",
+    "name": "login",
+    "elements": [
+      {
+        "id": "orangehrm login-verify successful login",
+        "keyword": "Scenario",
+        "name": "OrangeHRM Login Verify successful login",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\loginData.feature",
+    "id": "loginData",
+    "keyword": "Feature",
+    "name": "loginData",
+    "elements": [
+      {
+        "id": "data driven login test-login with multiple user credentials (example #1)",
+        "keyword": "Scenario",
+        "name": "Data Driven Login Test Login with multiple user credentials (example #1)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      },
+      {
+        "id": "data driven login test-login with multiple user credentials (example #2)",
+        "keyword": "Scenario",
+        "name": "Data Driven Login Test Login with multiple user credentials (example #2)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      },
+      {
+        "id": "data driven login test-login with multiple user credentials (example #3)",
+        "keyword": "Scenario",
+        "name": "Data Driven Login Test Login with multiple user credentials (example #3)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\Screenshot.feature",
+    "id": "Screenshot",
+    "keyword": "Feature",
+    "name": "Screenshot",
+    "elements": [
+      {
+        "id": "visual testing for rahul shetty practice website-capture homepage visual screenshot",
+        "keyword": "Scenario",
+        "name": "Visual Testing for Rahul Shetty Practice Website Capture homepage visual screenshot",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      },
+      {
+        "id": "visual testing for rahul shetty practice website-capture checkbox section visual screenshot",
+        "keyword": "Scenario",
+        "name": "Visual Testing for Rahul Shetty Practice Website Capture checkbox section visual screenshot",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      },
+      {
+        "id": "visual testing for rahul shetty practice website-capture dropdown section visual screenshot",
+        "keyword": "Scenario",
+        "name": "Visual Testing for Rahul Shetty Practice Website Capture dropdown section visual screenshot",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\upload.feature",
+    "id": "upload",
+    "keyword": "Feature",
+    "name": "upload",
+    "elements": [
+      {
+        "id": "file upload-upload different file types (example #1)",
+        "keyword": "Scenario",
+        "name": "File Upload Upload different file types (example #1)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      },
+      {
+        "id": "file upload-upload different file types (example #2)",
+        "keyword": "Scenario",
+        "name": "File Upload Upload different file types (example #2)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\WaitStretegies.feature",
+    "id": "WaitStretegies",
+    "keyword": "Feature",
+    "name": "WaitStretegies",
+    "elements": [
+      {
+        "id": "amazon search functionality by using wait strategies-validate search results load dynamically on amazon",
+        "keyword": "Scenario",
+        "name": "Amazon Search Functionality By using Wait Strategies Validate search results load dynamically on Amazon",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  },
+  {
+    "uri": "cypress\\e2e\\Windostab.feature",
+    "id": "Windostab",
+    "keyword": "Feature",
+    "name": "Windostab",
+    "elements": [
+      {
+        "id": "handle links that open in new tabs or windows-remove target attribute and open link in same tab",
+        "keyword": "Scenario",
+        "name": "Handle links that open in new tabs or windows Remove target attribute and open link in same tab",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ],
+        "retried": 0
+      }
+    ]
+  }
+]

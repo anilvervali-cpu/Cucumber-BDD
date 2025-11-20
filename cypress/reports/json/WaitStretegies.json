@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\WaitStretegies.feature",
+    "id": "WaitStretegies",
+    "keyword": "Feature",
+    "name": "WaitStretegies",
+    "elements": [
+      {
+        "id": "amazon search functionality by using wait strategies-validate search results load dynamically on amazon",
+        "keyword": "Scenario",
+        "name": "Amazon Search Functionality By using Wait Strategies Validate search results load dynamically on Amazon",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

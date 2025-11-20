@@ -1,0 +1,38 @@
+[
+  {
+    "uri": "cypress\\e2e\\formValidation.feature",
+    "id": "formValidation",
+    "keyword": "Feature",
+    "name": "formValidation",
+    "elements": [
+      {
+        "id": "form validation-validate error message for invalid credentials",
+        "keyword": "Scenario",
+        "name": "Form Validation Validate error message for invalid credentials",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "form validation-submit the form with valid data",
+        "keyword": "Scenario",
+        "name": "Form Validation Submit the form with valid data",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

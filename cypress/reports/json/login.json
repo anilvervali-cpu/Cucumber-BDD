@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\login.feature",
+    "id": "login",
+    "keyword": "Feature",
+    "name": "login",
+    "elements": [
+      {
+        "id": "orangehrm login-verify successful login",
+        "keyword": "Scenario",
+        "name": "OrangeHRM Login Verify successful login",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

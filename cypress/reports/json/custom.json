@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\custom.feature",
+    "id": "custom",
+    "keyword": "Feature",
+    "name": "custom",
+    "elements": [
+      {
+        "id": "login with custom command-successful login using custom command",
+        "keyword": "Scenario",
+        "name": "Login With Custom Command Successful login using custom command",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "uri": "cypress\\e2e\\Screenshot.feature",
+    "id": "Screenshot",
+    "keyword": "Feature",
+    "name": "Screenshot",
+    "elements": [
+      {
+        "id": "visual testing for rahul shetty practice website-capture homepage visual screenshot",
+        "keyword": "Scenario",
+        "name": "Visual Testing for Rahul Shetty Practice Website Capture homepage visual screenshot",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visual testing for rahul shetty practice website-capture checkbox section visual screenshot",
+        "keyword": "Scenario",
+        "name": "Visual Testing for Rahul Shetty Practice Website Capture checkbox section visual screenshot",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "visual testing for rahul shetty practice website-capture dropdown section visual screenshot",
+        "keyword": "Scenario",
+        "name": "Visual Testing for Rahul Shetty Practice Website Capture dropdown section visual screenshot",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

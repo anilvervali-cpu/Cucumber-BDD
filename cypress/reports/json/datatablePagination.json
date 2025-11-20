@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\datatablePagination.feature",
+    "id": "datatablePagination",
+    "keyword": "Feature",
+    "name": "datatablePagination",
+    "elements": [
+      {
+        "id": "pagination testing on datatables-validate pagination data and navigation",
+        "keyword": "Scenario",
+        "name": "Pagination Testing on DataTables Validate pagination data and navigation",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

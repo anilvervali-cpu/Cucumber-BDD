@@ -1,0 +1,52 @@
+[
+  {
+    "uri": "cypress\\e2e\\loginData.feature",
+    "id": "loginData",
+    "keyword": "Feature",
+    "name": "loginData",
+    "elements": [
+      {
+        "id": "data driven login test-login with multiple user credentials (example #1)",
+        "keyword": "Scenario",
+        "name": "Data Driven Login Test Login with multiple user credentials (example #1)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "data driven login test-login with multiple user credentials (example #2)",
+        "keyword": "Scenario",
+        "name": "Data Driven Login Test Login with multiple user credentials (example #2)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "data driven login test-login with multiple user credentials (example #3)",
+        "keyword": "Scenario",
+        "name": "Data Driven Login Test Login with multiple user credentials (example #3)",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

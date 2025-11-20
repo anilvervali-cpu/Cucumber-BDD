@@ -1,0 +1,24 @@
+[
+  {
+    "uri": "cypress\\e2e\\Windostab.feature",
+    "id": "Windostab",
+    "keyword": "Feature",
+    "name": "Windostab",
+    "elements": [
+      {
+        "id": "handle links that open in new tabs or windows-remove target attribute and open link in same tab",
+        "keyword": "Scenario",
+        "name": "Handle links that open in new tabs or windows Remove target attribute and open link in same tab",
+        "steps": [
+          {
+            "keyword": "Step",
+            "name": "passed",
+            "result": {
+              "status": "passed"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

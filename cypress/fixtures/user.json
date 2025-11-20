@@ -1,0 +1,5 @@
+[
+  { "username": "rahulshettyacademy", "password": "learning", "expected": "success" },
+  { "username": "invalidUser", "password": "learning", "expected": "failure" },
+  { "username": "rahulshettyacademy", "password": "wrongpass", "expected": "failure" }
+]

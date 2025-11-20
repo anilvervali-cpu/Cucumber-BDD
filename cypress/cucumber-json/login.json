@@ -1,0 +1,16 @@
+[
+  {
+    "uri": "features/login.feature",
+    "id": "login",
+    "keyword": "Feature",
+    "name": "login",
+    "elements": [
+      {
+        "id": "an-uncaught-error-was-detected-outside-of-a-test",
+        "keyword": "Scenario",
+        "name": "An uncaught error was detected outside of a test",
+        "steps": []
+      }
+    ]
+  }
+]
